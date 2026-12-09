@@ -23,17 +23,17 @@ Kusif wspomni, że nieco im zazdrości przygody, że będą mieli co miło wspom
 Jeśli jakimś cudem wpadną na to, by zapytać o Sirsze/druida mądrości, ten się zawaha, po czym powie, że Czwartemu Drimorowi niewiele byłó trzeba, żeby przebić swoją poprzedniczkę. 
 
 Zapytany o Drimorów:
-
+**Feidlimid** (fejlimit)
 Pierwszą przestrogę usłyszał **smukły lisogłowy**.
-
+**Fintan**
 Drugą przestrogę zapamiętał **borsuk o ciężkich rogach**.
-Orlaithe
+**Orlaithe**
 Trzecią przestrogę wzięła do serca ł**asica o dostojnych piórach i ostrym dziobie.**
-**Sirsze**(hitler)
+**Siobhan**(następczyni) **Sirsze**(hitler)
 Czwartą przestrogę spostrzegła ta o **twardej łusce i włosów gęstwinie.**
 **Ide**
 Piątą przestrogę posiadła **sroga sroka.**
-
+**Dubhshláine**(wymowa Duh-la-nje)
 Szóstą przestrogę wysłuchał **krętorogi o ostrym spojrzeniu.**
 **Cian**
 Siódmą przestrogę przyjął **z pokorą niedźwiedź łagodnego oblicza.**
