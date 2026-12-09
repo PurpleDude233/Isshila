@@ -3,7 +3,19 @@
 
 ---
 
+### Część 1: Randka
+
+Kusif miły, wykazuje zainteresowanie ranami i stratami odniesionymi przez towarzyszy, wyraża współczucie i oferuje pomoc.
+
+Na rozluźnienie atmosfery proponuje grę wymian, w jego posiadaniu jest:
+- czerwona, paląca przyprawa
+- żółta, wonna przyprawa
+- żywica do żucia
+- ułamany kamyk, który pod kątem wygląda trochę jak półksiężyc.
+Przyprawy pochodzą zza morza, czerwona znajoma dla eliana i lyry (papryka) natomiast żółta znana tylko lyrze za wysoki rzut na pamięć, to asafetyda, czarcie łajno
+
 ### Część 2: Corridors of Katabasis
+ 
  
 Katabaza opisy, jakis fajny landscape moze w oddali
 ### Część 3: Antyciała
