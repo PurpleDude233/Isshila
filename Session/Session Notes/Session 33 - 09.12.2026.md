@@ -12,7 +12,15 @@ Na rozluźnienie atmosfery proponuje grę wymian, w jego posiadaniu jest:
 - żółta, wonna przyprawa
 - żywica do żucia
 - ułamany kamyk, który pod kątem wygląda trochę jak półksiężyc.
-Przyprawy pochodzą zza morza, czerwona znajoma dla eliana i lyry (papryka) natomiast żółta znana tylko lyrze za wysoki rzut na pamięć, to asafetyda, tzw. czarcie łajno, niezwykle intensywna, odurzająca wręcz substancja, używana w kuchni jeszcze dalszych krain niż jej ojczyzna, mało któy z jej rodaków był na tyle daleko (bądź na tyle majętny) żeby jąposiąść.
+Przyprawy pochodzą zza morza, czerwona znajoma dla eliana i lyry (papryka) natomiast żółta znana tylko lyrze za wysoki rzut na pamięć, to asafetyda, tzw. czarcie łajno, niezwykle intensywna, odurzająca wręcz substancja, używana w kuchni jeszcze dalszych krain niż jej ojczyzna, mało któy z jej rodaków był na tyle daleko (bądź na tyle majętny) żeby ją posiąść.
+
+Kusif może udawać, że kamyk ma jakieś magiczne znaczenie, ale rzut na insight/twoja gra zdradzi, że tylko się droczy, po przyłapaniu poinformuje, że ten kamień nie wpadł w jego ręce ze względu na niesione przezeń znaczenie, co nie znaczy, że w twoich rękach nie może jakiegoś nabrać.
+
+Jeśli gracze niewytargują wszystkich przypraw, kusif i tak ich nimi poczęstuje w propozycji gulaszu.
+
+Kusif wspomni, że nieco im zazdrości przygody, że będą mieli co miło wspominać, bycie razem zgrają pakującą się w tarapaty, że dla niego wyspa miała dużo mniej ekscytujący obowiązek. Jeśli drążą, to zdradza, że jako ósmy z siedmiu tak samo jak oni się odradza, ale kiedy oni odradzają się tylko tym samym ciałem, on zachowuje wspomnienia. Drimor bez eremu, którego zadaniem jest pomagać pozostałym siedmiu w dotrzymaniu standardów swoich poprzedników.
+
+Jeśli jakimś cudem wpadną na to, by zapytać o Sirsze/druida mądrości, ten się zawaha, po czym powie, że Czwartemu Drimorowi niewiele byłó trzeba, żeby przebić swoją poprzedniczkę. 
 
 ### Część 2: Corridors of Katabasis
  
