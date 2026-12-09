@@ -56,4 +56,6 @@ L -  atakuje najsilniejszego/castera
 
 Na końcu utorowanej sobie drogi znajduje się wąska, wysoka szczelina -- jedyna droga wyjścia. Podróż przez ciemność się dłuży, wyjątkowo nie towarzyszy wam już ani błysk lawendowego światła. W końcu jednak dobiega was inny bodziec, dźwięk zamykających się, ciężkich wrót.
 
+Towarzystwo ściany znika, a wasz głos niesie się inaczej przez ciemność, wygląda na to, że jesteście w owalnej komorze. Ogień nie płonie (nie ma tu powietrza). Na środku sali
 ### Część 5: ...która okazuje się piwnicą Wehikułu
+
