@@ -12,7 +12,7 @@ Na rozluźnienie atmosfery proponuje grę wymian, w jego posiadaniu jest:
 - żółta, wonna przyprawa
 - żywica do żucia
 - ułamany kamyk, który pod kątem wygląda trochę jak półksiężyc.
-Przyprawy pochodzą zza morza, czerwona znajoma dla eliana i lyry (papryka) natomiast żółta znana tylko lyrze za wysoki rzut na pamięć, to asafetyda, czarcie łajno
+Przyprawy pochodzą zza morza, czerwona znajoma dla eliana i lyry (papryka) natomiast żółta znana tylko lyrze za wysoki rzut na pamięć, to asafetyda, tzw. czarcie łajno, niezwykle intensywna, odurzająca wręcz substancja, używana w kuchni jeszcze dalszych krain niż jej ojczyzna, mało kto
 
 ### Część 2: Corridors of Katabasis
  
